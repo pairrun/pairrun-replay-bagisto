@@ -9,7 +9,10 @@ app:
     && sed -i 's/^DB_CONNECTION=.*/DB_CONNECTION=pgsql/' .env
     && sed -i 's/^return \[/&\n    App\\Providers\\TracingServiceProvider::class,/' bootstrap/providers.php
     && touch storage/installed
+    && sed -i "s/^    'enabled' => true,/    'enabled' => false,/" config/responsecache.php
     && npm install && npm run build
+  # (hand) build: the full-page cache is off. With it, every visit after the first gets the saved
+  # page and none of the page's own code runs, so there's nothing to measure.
   # (hand) build: `storage/installed` marks the app as installed. Without it every page, /up too,
   # redirects to the installer, and pairrun waits for /up before it seeds.
   start: cd public && APP_ENV=production APP_DEBUG=false XDEBUG_MODE=off PHP_CLI_SERVER_WORKERS=8 php -S 127.0.0.1:$PORT ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php
