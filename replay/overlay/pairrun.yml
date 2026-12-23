@@ -8,7 +8,10 @@ app:
     && (grep -qE '^APP_KEY="?[^"[:space:]]' .env || (echo; echo APP_KEY=pairrun-test-key-only-not-secret) >> .env)
     && sed -i 's/^DB_CONNECTION=.*/DB_CONNECTION=pgsql/' .env
     && sed -i 's/^return \[/&\n    App\\Providers\\TracingServiceProvider::class,/' bootstrap/providers.php
+    && touch storage/installed
     && npm install && npm run build
+  # (hand) build: `storage/installed` marks the app as installed. Without it every page, /up too,
+  # redirects to the installer, and pairrun waits for /up before it seeds.
   start: cd public && APP_ENV=production APP_DEBUG=false XDEBUG_MODE=off PHP_CLI_SERVER_WORKERS=8 php -S 127.0.0.1:$PORT ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php
   services: docker-compose.pairrun-db.yml
   ready: /up
