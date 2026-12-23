@@ -1,0 +1,43 @@
+pr11708	11708	fbb3bae4f28abe650800eea09afb89dbb977f097	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	refactor: use ??=, catch without variable, typed constants and array_all()
+pr11710	11710	b7dfdfa88a2ab6ea754e89c3cd14768a14c61a86	fbb3bae4f28abe650800eea09afb89dbb977f097	refactor: add native types to closures, private methods and private properties
+pr11707	11707	6cc644ae231e24c15fae68eadac72d9e5817c2c2	b7dfdfa88a2ab6ea754e89c3cd14768a14c61a86	refactor: use first-class callables, str_contains() and ::class
+pr11713	11713	26d4845a030b6ca0cb91c8b297a6fd0abb8a1304	6cc644ae231e24c15fae68eadac72d9e5817c2c2	Remove unused exception variables in catch
+pr11709	11709	1149643ad20d2b13b32355163adf16917d2e0185	85833694b96544276a59cee14e8f9e62787ddb68	refactor: remove dead code
+pr11706	11706	b87e1061824b9b4721100a7e251451c800eecd36	1149643ad20d2b13b32355163adf16917d2e0185	refactor: remove docblock tags that contradict native types
+pr11703	11703	0346a8bd313dcaf5c7a1b176dc16ab41336a22fe	5e3be2925719359d08521c52ff7c47ad52383b08	fix: #11700 fill in translation placeholders that showed as raw text
+pr11702	11702	2de2cdd5b424c76c48bf99086864261c91675ade	0346a8bd313dcaf5c7a1b176dc16ab41336a22fe	fix: count the full previous period on admin reports
+pr11701	11701	6e21ae466be86e2517c55890804c9f1608e5a8a2	4a1531d6e59308d4ea33b7718cdd91e4122618cc	fix: read CSV import rows longer than 4096 bytes as a single row
+pr11693	11693	2c97e5f794c32d05494070e2293786d0ca9aef9c	6e21ae466be86e2517c55890804c9f1608e5a8a2	refactor: remove @return void from constructors
+aa01	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa02	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa03	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa04	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa05	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa06	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa07	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa08	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa09	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa10	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa11	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa12	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa13	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa14	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa15	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa16	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa17	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa18	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa19	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa20	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa21	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa22	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa23	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa24	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa25	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa26	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa27	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa28	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa29	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa30	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa31	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa32	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+aa33	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself

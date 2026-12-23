@@ -1,0 +1,27 @@
+# From `pairrun init --yes` (1.4.0). Changes by hand are marked (hand).
+version: 1
+
+app:
+  build: >-
+    composer install --no-interaction --no-progress
+    && ([ -f .env ] || cp .env.example .env)
+    && (grep -qE '^APP_KEY="?[^"[:space:]]' .env || (echo; echo APP_KEY=pairrun-test-key-only-not-secret) >> .env)
+    && sed -i 's/^DB_CONNECTION=.*/DB_CONNECTION=pgsql/' .env
+    && sed -i 's/^return \[/&\n    App\\Providers\\TracingServiceProvider::class,/' bootstrap/providers.php
+    && npm install && npm run build
+  start: cd public && APP_ENV=production APP_DEBUG=false XDEBUG_MODE=off PHP_CLI_SERVER_WORKERS=8 php -S 127.0.0.1:$PORT ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php
+  services: docker-compose.pairrun-db.yml
+  ready: /up
+  # The app's own installer, with its demo products. Only ever pairrun's own database.
+  seed: php artisan bagisto:install --no-interaction --demo-samples --force
+  database:
+    service: db
+    url_env: DB_URL
+    queries: false
+
+flows:
+  - perf/home.spec.ts
+  - perf/category.spec.ts
+  - perf/product.spec.ts
+
+blocking: on
