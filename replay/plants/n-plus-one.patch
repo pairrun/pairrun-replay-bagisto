@@ -1,0 +1,20 @@
+diff --git a/packages/Webkul/Shop/src/Http/Resources/ProductCardResource.php b/packages/Webkul/Shop/src/Http/Resources/ProductCardResource.php
+index 6b3db52227..3d11a2c5ba 100644
+--- a/packages/Webkul/Shop/src/Http/Resources/ProductCardResource.php
++++ b/packages/Webkul/Shop/src/Http/Resources/ProductCardResource.php
+@@ -4,6 +4,7 @@
+ 
+ use Illuminate\Http\Request;
+ use Illuminate\Http\Resources\Json\JsonResource;
++use Illuminate\Support\Facades\DB;
+ use Webkul\Product\Helpers\Review;
+ 
+ class ProductCardResource extends JsonResource
+@@ -43,6 +44,7 @@ public function toArray($request)
+             'sku' => $this->sku,
+             'name' => $this->name,
+             'url_key' => $this->url_key,
++            'sold' => (int) DB::table('order_items')->where('product_id', $this->id)->sum('qty_ordered'),
+             'base_image' => product_image()->getProductBaseImage($this),
+             'is_new' => (bool) $this->new,
+             'is_featured' => (bool) $this->featured,

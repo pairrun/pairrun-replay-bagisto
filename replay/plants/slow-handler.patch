@@ -1,0 +1,13 @@
+diff --git a/packages/Webkul/Shop/src/Http/Controllers/HomeController.php b/packages/Webkul/Shop/src/Http/Controllers/HomeController.php
+index f24859ce6f..29adafe344 100755
+--- a/packages/Webkul/Shop/src/Http/Controllers/HomeController.php
++++ b/packages/Webkul/Shop/src/Http/Controllers/HomeController.php
+@@ -38,6 +38,8 @@ public function __construct(
+      */
+     public function index()
+     {
++        usleep(290_000);
++
+         $sections = $this->sectionRepository->getRenderable(
+             core()->getCurrentChannel()->id,
+             core()->getCurrentChannel()->theme

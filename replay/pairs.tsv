@@ -41,3 +41,5 @@ aa30	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359
 aa31	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
 aa32	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
 aa33	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	A/A: the newest merged commit against itself
+plant-n1	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	Plant: n-plus-one	n-plus-one.patch
+plant-slow	-	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	acf6bd3990d844f8bbe206a9eb81d359b1f6c89c	Plant: slow-handler	slow-handler.patch
